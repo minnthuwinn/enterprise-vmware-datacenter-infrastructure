@@ -43,6 +43,7 @@ Generalized logical overview; backup network and storage destination are not dep
 - [Storage and resilience](docs/storage-design.md)
 - [Commissioning and testing](docs/commissioning-and-testing.md)
 - [Monitoring and backup](docs/monitoring-and-backup.md)
+- [Enterprise operations and recovery runbook](docs/operations-runbook.md)
 - [Lifecycle and upgrades](docs/lifecycle-and-upgrades.md)
 
 ## Evidence and confidentiality
